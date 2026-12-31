@@ -1,0 +1,5 @@
+*.vsix
+assets/**
+.git/**
+.gitignore
+*.zip

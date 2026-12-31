@@ -1,0 +1,47 @@
+{
+  "name": "suave-solstice",
+  "displayName": "Suave Solstice",
+  "publisher": "SarveshPatil",
+  "version": "0.4.0",
+  "description": "Apricot Dawn and Indigo Tide for VS Code. A sunlit ivory editor and a midnight indigo editor with six bracket colors and semantic highlighting.",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "light",
+    "dark",
+    "indigo",
+    "apricot",
+    "aqua"
+  ],
+  "galleryBanner": {
+    "color": "#10132B",
+    "theme": "dark"
+  },
+  "icon": "solstice.png",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Suave Solstice · Apricot Dawn",
+        "uiTheme": "vs",
+        "path": "./dawn.json"
+      },
+      {
+        "label": "Suave Solstice · Indigo Tide",
+        "uiTheme": "vs-dark",
+        "path": "./tide.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/priceds/SuaveSolstice.git"
+  },
+  "homepage": "https://github.com/priceds/SuaveSolstice#readme",
+  "bugs": {
+    "url": "https://github.com/priceds/SuaveSolstice/issues"
+  }
+}
